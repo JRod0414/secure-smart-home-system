@@ -16,6 +16,9 @@ pnpm-debug.log*
 # Local SQLite data
 backend/data/
 
+# Local project documentation
+Security_System_Parts.pdf
+
 # Real backend device credentials
 backend/config/devices.json
 
